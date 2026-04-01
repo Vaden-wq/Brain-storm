@@ -1,7 +1,7 @@
 # 🌍 BrainStorm
 
 ## 📌 Description
-My project is on global warming and its effects.
+My project is on global warming and its effects. It is a game made on pygame zero
 ---
 
 ## ❗ The Problem
